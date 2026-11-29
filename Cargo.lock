@@ -1258,7 +1258,7 @@ dependencies = [
 [[package]]
 name = "juiz_broker_suite"
 version = "0.0.0"
-source = "git+https://github.com/OpenJUIZ/juiz?rev=bdc44e81fbabb24a5b0c9b0c5a0d7629a6f82411#bdc44e81fbabb24a5b0c9b0c5a0d7629a6f82411"
+source = "git+https://github.com/OpenJUIZ/juiz?rev=3fde557c9cae078d1e007f0d9a2e208fc7b81d31#3fde557c9cae078d1e007f0d9a2e208fc7b81d31"
 dependencies = [
  "juiz_core",
  "juiz_sdk",
@@ -1269,7 +1269,7 @@ dependencies = [
 [[package]]
 name = "juiz_core"
 version = "0.4.0"
-source = "git+https://github.com/OpenJUIZ/juiz?rev=bdc44e81fbabb24a5b0c9b0c5a0d7629a6f82411#bdc44e81fbabb24a5b0c9b0c5a0d7629a6f82411"
+source = "git+https://github.com/OpenJUIZ/juiz?rev=3fde557c9cae078d1e007f0d9a2e208fc7b81d31#3fde557c9cae078d1e007f0d9a2e208fc7b81d31"
 dependencies = [
  "axum",
  "base64 0.22.1",
@@ -1301,7 +1301,7 @@ dependencies = [
 [[package]]
 name = "juiz_idl"
 version = "0.4.0"
-source = "git+https://github.com/OpenJUIZ/juiz?rev=bdc44e81fbabb24a5b0c9b0c5a0d7629a6f82411#bdc44e81fbabb24a5b0c9b0c5a0d7629a6f82411"
+source = "git+https://github.com/OpenJUIZ/juiz?rev=3fde557c9cae078d1e007f0d9a2e208fc7b81d31#3fde557c9cae078d1e007f0d9a2e208fc7b81d31"
 dependencies = [
  "base64 0.22.1",
  "clap",
@@ -1314,7 +1314,7 @@ dependencies = [
 [[package]]
 name = "juiz_macro"
 version = "0.4.0"
-source = "git+https://github.com/OpenJUIZ/juiz?rev=bdc44e81fbabb24a5b0c9b0c5a0d7629a6f82411#bdc44e81fbabb24a5b0c9b0c5a0d7629a6f82411"
+source = "git+https://github.com/OpenJUIZ/juiz?rev=3fde557c9cae078d1e007f0d9a2e208fc7b81d31#3fde557c9cae078d1e007f0d9a2e208fc7b81d31"
 dependencies = [
  "anyhow",
  "litrs",
@@ -1344,7 +1344,7 @@ dependencies = [
 [[package]]
 name = "juiz_sdk"
 version = "0.4.0"
-source = "git+https://github.com/OpenJUIZ/juiz?rev=bdc44e81fbabb24a5b0c9b0c5a0d7629a6f82411#bdc44e81fbabb24a5b0c9b0c5a0d7629a6f82411"
+source = "git+https://github.com/OpenJUIZ/juiz?rev=3fde557c9cae078d1e007f0d9a2e208fc7b81d31#3fde557c9cae078d1e007f0d9a2e208fc7b81d31"
 dependencies = [
  "anyhow",
  "base64 0.22.1",
@@ -1364,7 +1364,7 @@ dependencies = [
 [[package]]
 name = "juiz_std_types"
 version = "0.4.0"
-source = "git+https://github.com/OpenJUIZ/juiz?rev=bdc44e81fbabb24a5b0c9b0c5a0d7629a6f82411#bdc44e81fbabb24a5b0c9b0c5a0d7629a6f82411"
+source = "git+https://github.com/OpenJUIZ/juiz?rev=3fde557c9cae078d1e007f0d9a2e208fc7b81d31#3fde557c9cae078d1e007f0d9a2e208fc7b81d31"
 dependencies = [
  "juiz_idl",
  "juiz_sdk",
@@ -1373,7 +1373,7 @@ dependencies = [
 [[package]]
 name = "juiz_types"
 version = "0.4.0"
-source = "git+https://github.com/OpenJUIZ/juiz?rev=bdc44e81fbabb24a5b0c9b0c5a0d7629a6f82411#bdc44e81fbabb24a5b0c9b0c5a0d7629a6f82411"
+source = "git+https://github.com/OpenJUIZ/juiz?rev=3fde557c9cae078d1e007f0d9a2e208fc7b81d31#3fde557c9cae078d1e007f0d9a2e208fc7b81d31"
 dependencies = [
  "base64 0.22.1",
  "regex",
@@ -1386,7 +1386,7 @@ dependencies = [
 [[package]]
 name = "juiz_webui"
 version = "0.4.0"
-source = "git+https://github.com/OpenJUIZ/juiz?rev=bdc44e81fbabb24a5b0c9b0c5a0d7629a6f82411#bdc44e81fbabb24a5b0c9b0c5a0d7629a6f82411"
+source = "git+https://github.com/OpenJUIZ/juiz?rev=3fde557c9cae078d1e007f0d9a2e208fc7b81d31#3fde557c9cae078d1e007f0d9a2e208fc7b81d31"
 dependencies = [
  "rust-embed",
 ]
