@@ -3,8 +3,7 @@
 # (docs/spec/broker-plugin-abi.md §10.4)。
 #
 #   1. juiz broker install qmp --from <アーカイブ> (隣の .sha256 で照合される)
-#   2. juiz broker list で used と出る (組み込みの qmp がある juiz では not used (builtin) になるので、
-#      相手の juiz は JUIZ_NO_BUILTIN_QMP=1 scripts/build-juiz.sh でビルドしておく)
+#   2. juiz broker list で used と出る (juiz#662 より前の、qmp を組み込んだ juiz では not used (builtin) になる)
 #   3. conf の brokers に type_name: qmp を書いた juiz を立て、置き場所から読んだログを確かめる
 #   4. conf なしの juiz -s qmp://… で Process を呼べる (クライアントも置き場所から読む)
 #   5. juiz broker remove qmp
@@ -58,7 +57,7 @@ out="$("$juiz" broker list 2>&1)"
 echo "$out"
 if echo "$out" | grep -E "^qmp" | grep -qF "builtin"; then
     echo "error: this juiz has the builtin qmp broker, so the installed one is not used." >&2
-    echo "       Build it with 'JUIZ_NO_BUILTIN_QMP=1 scripts/build-juiz.sh'." >&2
+    echo "       Use juiz after OpenJUIZ/juiz#662 (scripts/build-juiz.sh builds the one in juiz-rev.txt)." >&2
     exit 1
 fi
 echo "$out" | grep -E "^qmp" | grep -F "$version" | grep -q "used"

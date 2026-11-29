@@ -52,7 +52,7 @@ conf の `plugins.broker_factories.juiz_qmp_broker` でライブラリ(`libjuiz_
 cargo build --release                  # target/release/libjuiz_qmp_broker.so など
 scripts/test.sh                        # テスト (ポート 5012〜5066・8032〜8069 などを使う)
 scripts/package.sh x86_64-unknown-linux-gnu    # dist/ にアーカイブと .sha256
-JUIZ_NO_BUILTIN_QMP=1 scripts/build-juiz.sh    # 確かめの相手の juiz を qmp の組み込みなしでビルドし直す
+scripts/build-juiz.sh                  # 確かめの相手の juiz をビルドする (scripts/test.sh も同じものをビルドする)
 scripts/check-install.sh dist/juiz_broker-qmp-*.tar.gz target/debug   # juiz broker install で入れて使えるか
 ```
 

@@ -30,4 +30,5 @@ pub const QMP: RemoteBroker = RemoteBroker {
     port_offset: 0,
     register,
     new_crud_proxy: |manifest| Ok(Box::new(proxy(manifest)?)),
+    address: juiz_broker_suite::remote::host_port,
 };

@@ -102,7 +102,7 @@ jobs:
           esac
 
       - name: Build juiz to check the archive
-        run: JUIZ_NO_BUILTIN_QMP=1 scripts/build-juiz.sh
+        run: scripts/build-juiz.sh
 
       - name: Install the archive with juiz broker install and use it
         run: scripts/check-install.sh "$ARCHIVE" target/debug
