@@ -29,7 +29,7 @@ plugin = []
 # C ABI のブローカーは juiz_sdk のグルーだけで作る。juiz_core には依存しない (broker-plugin-abi.md §2 の 4)。
 # juiz の rev はテストが使う juiz_core・juiz_broker_suite と同じにする (同じ juiz_sdk を 1 つだけ使うため)。
 # rev を変えるときは juiz-rev.txt も変える (CI はその rev の juiz をビルドしてテストの相手にする)
-juiz_sdk = { git = "https://github.com/OpenJUIZ/juiz", rev = "e208353cdf2122cd5f9ec984775d03ebd32b2124" }
+juiz_sdk = { git = "https://github.com/OpenJUIZ/juiz", rev = "8dacdc728ba9f42777130c77e704d4554f5ce59d" }
 serde_json = "1"
 futures = "0.3.29"
 # 非同期の処理はこのブローカーが持つランタイムでする (ホストのランタイムは使わない)
@@ -40,10 +40,10 @@ quinn = "0.11.3"
 
 [dev-dependencies]
 # テストだけ。プラグイン自身は juiz_core を使わない
-juiz_core = { git = "https://github.com/OpenJUIZ/juiz", rev = "e208353cdf2122cd5f9ec984775d03ebd32b2124" }
+juiz_core = { git = "https://github.com/OpenJUIZ/juiz", rev = "8dacdc728ba9f42777130c77e704d4554f5ce59d" }
 # どのブローカーでも成り立つ確認 (juiz の brokers/broker_suite、crates.io には無い)。
 # 例のプラグインと juiz コマンドの置き場所は環境変数 JUIZ_BROKER_SUITE_TARGET_DIR で渡す (scripts/test.sh)
-juiz_broker_suite = { git = "https://github.com/OpenJUIZ/juiz", rev = "e208353cdf2122cd5f9ec984775d03ebd32b2124" }
+juiz_broker_suite = { git = "https://github.com/OpenJUIZ/juiz", rev = "8dacdc728ba9f42777130c77e704d4554f5ce59d" }
 uuid = { version = "1", features = ["v4"] }
 # モデルのベンチ (tests/broker/bench/container_model.rs) で HTTP の生のバイト列と比べるため
 reqwest = { version = "0.12.8", default-features = false, features = ["blocking", "json", "rustls-tls-native-roots"] }
