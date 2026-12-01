@@ -31,3 +31,11 @@ fn sends_images_and_arrays_as_frames() -> JuizResult<()> {
     let _ = env_logger::try_init();
     remote::sends_images_and_arrays(&QMP)
 }
+
+/// トレースの文脈がフレームの trace で届く (juiz の docs/spec/telemetry.md §7.3、juiz#714)。
+/// プラグインはフレームの中を見ずに運ぶだけなので、プラグインは変えていない
+#[test]
+fn trace_context_is_carried_in_frames() -> JuizResult<()> {
+    let _ = env_logger::try_init();
+    remote::trace_propagates(&QMP)
+}
