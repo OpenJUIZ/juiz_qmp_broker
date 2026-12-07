@@ -42,7 +42,7 @@ fn bench_container_model() -> JuizResult<()> {
     manifest["processes"] = jvalue!([]);
     manifest["ecs"] = jvalue!([]);
     System::new(manifest)?
-        .set_working_dir(&dir.0)
+        .with_working_dir(&dir.0)
         .setup()?
         .run_and_do_once(|system| {
             let client = reqwest::blocking::Client::builder()

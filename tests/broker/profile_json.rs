@@ -10,7 +10,7 @@
 
 use crate::common::*;
 use juiz_core::prelude::*;
-use juiz_sdk::process_identifier::ProcessIdentifier;
+use juiz_sdk::identifier::ProcessIdentifier;
 
 const PORT: i64 = 5028;
 const HTTP_PORT: i64 = 8099;
