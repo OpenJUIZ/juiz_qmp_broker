@@ -105,17 +105,17 @@ fn serve(port: i64) -> JuizResult<()> {
                 .use_memo(false)
                 .add_image_arg("img", "image");
             for (m, f) in [
-                (source, bench_source as juiz_sdk::processes::ProcessBodyFunctionType),
+                (source, bench_source as juiz_core::prelude::ProcessBodyFunctionType),
                 (sink, bench_sink),
             ] {
                 let type_name = m.type_name.clone();
                 let pf = process_factory_create(m, f)?;
                 worker.store_mut().processes.register_factory(&type_name, pf)?;
             }
-            worker.create_process_ref(&ProcessManifest::new("bench_source").name("source0").use_memo(false))?;
-            worker.create_process_ref(&ProcessManifest::new("bench_sink").name("sink0").use_memo(false))?;
+            worker.create_process(&ProcessManifest::new("bench_source").name("source0").use_memo(false))?;
+            worker.create_process(&ProcessManifest::new("bench_sink").name("sink0").use_memo(false))?;
             let topic_sink = worker
-                .create_process_ref(&ProcessManifest::new("bench_sink").name("topic_sink0").use_memo(false))?;
+                .create_process(&ProcessManifest::new("bench_sink").name("topic_sink0").use_memo(false))?;
             worker.process_subscribe_topic(topic_sink, &"img".to_owned(), TopicManifest::new(TOPIC))?;
         }
         println!("{READY}");
